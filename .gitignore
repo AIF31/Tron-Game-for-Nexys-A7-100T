@@ -1,0 +1,10 @@
+# Vivado and simulation outputs
+*.bit
+*.jou
+*.log
+*.str
+.Xil/
+xsim.dir/
+*.wdb
+*.pb
+build/
