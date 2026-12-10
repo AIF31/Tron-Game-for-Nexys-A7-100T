@@ -17,6 +17,11 @@ The first line of each `.sv` file gives its author and co-author; the second say
 | `tools/sun_table.py` | Makes the sun table: `python3 tools/sun_table.py sprites/sun_rows_roman.mem`. |
 | `web/p2_controller.html` | Player 2's web page (Chrome or Edge, Web Serial, 115200 baud). |
 | `build_game_top.tcl` | Builds the design from these files, with no Vivado project. |
+| `bitstream/game_top.bit` | The bitstream of the game, ready to program the board. |
+
+## Play
+
+Program the Nexys A7-100T with `bitstream/game_top.bit` from the Vivado Hardware Manager, connect a VGA monitor, and open `web/p2_controller.html` for Player 2. This bitstream was tested on the board; it was built just before the final update to the sun drawing (`sun_layer`), so its sun looks slightly different from a new build of this source.
 
 ## Build
 

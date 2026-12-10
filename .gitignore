@@ -1,5 +1,6 @@
 # Vivado and simulation outputs
 *.bit
+!bitstream/game_top.bit
 *.jou
 *.log
 *.str
