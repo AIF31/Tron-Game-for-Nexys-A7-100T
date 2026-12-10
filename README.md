@@ -21,7 +21,7 @@ The first line of each `.sv` file gives its author and co-author; the second say
 
 ## Play
 
-Program the Nexys A7-100T with `bitstream/game_top.bit` from the Vivado Hardware Manager, connect a VGA monitor, and open `web/p2_controller.html` for Player 2. This bitstream was tested on the board; it was built just before the final update to the sun drawing (`sun_layer`), so its sun looks slightly different from a new build of this source.
+Program the Nexys A7-100T with `bitstream/game_top.bit` from the Vivado Hardware Manager, connect a VGA monitor, and open `web/p2_controller.html` for Player 2. This bitstream was tested on the board; it was built just before the final update to the sun drawing (`sun_layer`), so it has the earlier version of the sun. Build the source to get the final one.
 
 ## Build
 
